@@ -7,7 +7,75 @@
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
-    
+    <header>
+        <span>🍝</span>
+        <h1>Le Carnet Gourmand</h1>
+        <p>Avis des lecteurs</p>
+    </header>
+
+    <main>
+        <article>
+            <h2>Pâtes crémeuses au citron</h2>
+            <p>Laissez votre avis sur cette recette grâce au formulaire ci-contre.</p>
+
+            <div>
+                <h3>Ingrédients</h3>
+                <ul>
+                    <li>Pâtes</li>
+                    <li>Crème</li>
+                    <li>Citron</li>
+                    <li>Parmesan</li>
+                </ul>
+
+                <h3>Préparation</h3>
+                <ol>
+                    <li>Cuire les pâtes.</li>
+                    <li>Mélanger la crème et le citron.</li>
+                    <li>Ajouter le parmesan.</li>
+                </ol>
+            </div>
+        </article>
+
+        <section>
+            <h2>Laisser un commentaire</h2>
+
+            <form>
+                <label for="name">Votre nom</label>
+                <input type="text" name="name" id="name" placeholder="Ex : Léa">
+                <small>Minimum 2 caractères</small>
+
+                <label for="message">Votre commentaire</label>
+                <textarea name="message" id="message" placeholder="Votre avis sur la recette..."></textarea>
+                <small>Minimum 10 caractères</small>
+
+                <button type="submit">Publier</button>
+            </form>
+
+            <!--Error message-->
+            <p id="error-message"></p>
+
+            <h2>Commentaires</h2>
+            <div>
+                <article>
+                    <strong>Téo</strong>
+                    <p>Superbe recette !</p>
+                    <button type="button">🗑️ Supprimer</button>
+                </article>
+
+                <article>
+                    <strong>Léa</strong>
+                    <p>Test de commentaire</p>
+                    <button type="button">🗑️ Supprimer</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>Devoir JavaScript &mdash; Frontend</small>
+    </footer>
+
     <script src="./assets/js/script.js"></script>
 </body>
 </html>
